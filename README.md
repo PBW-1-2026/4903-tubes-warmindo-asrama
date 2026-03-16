@@ -5,7 +5,6 @@ Web Aplikasi Warmindo Asrama Tel-U ini adalah sebuah Web Aplikasi yang bertujuan
 Web Aplikasi ini dikhususkan untuk pengguna seperti:
 1. Mahasiswa yang tinggal di Asrama Telkom University
 2. Penjual makanan/minuman di Warmindo Asrama
-3. Admin pengelola Warmindo
 
 Fitur Aplikasi:
 1. Mahasiswa dapat melihat daftar menu makanan dan minuman
