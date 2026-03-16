@@ -23,4 +23,4 @@ Fitur Aplikasi:
 |------------  |-----------------             |------------------  |
 | 607062500033 | Farrel Althaf An-Nasai       | farrelalthaf       |
 | 607062530001 | Mhd. Alif Rofiansyah Siregar | alifsiregar2007-ux |
-| 670620xxxx   | Nama Mahasiswa3              | usernameMhs3       |
+| 607062500050 | M. Rasyid Asyran             | kingmra11         |
