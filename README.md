@@ -1,5 +1,3 @@
-# <<<<<<< HEAD
-
 # Warmindo Asrama
 
 Web Aplikasi Warmindo Asrama Tel-U ini adalah sebuah Web Aplikasi yang bertujuan untuk mempermudah mahasiswa dalam memesan makanan dan minuman dari Warmindo yang berada di area Asrama Telkom University. Aplikasi ini membantu mahasiswa dan penjual dalam melakukan pemesanan agar lebih efisien.
@@ -29,5 +27,3 @@ Fitur Aplikasi:
 | 607062530001 | Mhd. Alif Rofiansyah Siregar | alifsiregar2007-ux |
 | 607062500050 | M. Rasyid Asyran             | kingmra11          |
 | 607062500010 | M. Razwa Rizky Syakir        | razwa28            |
-
-> > > > > > > 9b38a6383df592d705ae1d1b4c0cfd74061921ad
