@@ -12,7 +12,6 @@ Fitur Aplikasi:
 3. Mahasiswa dapat melakukan pembayaran
 4. Mahasiswa dapat melihat status pesanan
 5. Penjual dapat menambahkan menu makanan/minuman
-6. Penjual dapat membuat struk
 7. Penjual dapat mengelola pesanan dari mahasiswa
 8. Penjual dapat membuat struk
 9. Penjual dapat mengupdate status pesanan
